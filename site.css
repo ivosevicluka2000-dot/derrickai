@@ -146,11 +146,6 @@ p { line-height: 1.58; }
 .graphite { background: #dedfdb; }
 .fit { padding-block: clamp(45px, 7vw, 96px); text-align: center; }
 .fit h2 { max-width: 770px; margin: auto; }
-.notice { margin-top: clamp(36px, 6vw, 76px); padding: clamp(20px, 4vw, 38px); border: 1px solid var(--border); background: var(--panel); }
-.notice h2 { font-size: 1.25rem; font-weight: 600; letter-spacing: 0; }
-.notice h2 span { margin-right: 5px; color: var(--accent); }
-.notice p { margin-top: 14px; }
-.notice-lead { font-size: 1.125rem; font-weight: 500; }
 
 .features, .workflow-list { margin: 25px 0 0; }
 .features div { display: grid; grid-template-columns: minmax(195px, 29%) 1fr; align-items: baseline; gap: 12px; padding-block: 19px; border-top: 1px solid var(--border); }
