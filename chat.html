@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Chat | Derrick Abaitey AI</title>
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="chat.css">
+  <script src="chat.js" defer></script>
+</head>
+<body class="chat-page">
+  <aside id="sidebar" class="sidebar" aria-label="Conversations">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true"></span>Derrick Abaitey AI</a>
+    <button id="new-chat" type="button">＋ New chat</button>
+    <div class="history-label">Conversations</div>
+    <nav id="history" aria-label="Chat history"></nav>
+    <a class="back" href="index.html">Back to landing page</a>
+  </aside>
+
+  <main class="workspace">
+    <header class="chat-header">
+      <button id="toggle-sidebar" type="button" aria-controls="sidebar" aria-expanded="false" aria-label="Open conversations">☰</button>
+      <span>Business growth assistant</span>
+      <span class="demo-tag">Demo</span>
+    </header>
+    <div class="chat-scroll" id="chat-scroll">
+      <section class="welcome" id="welcome">
+        <span class="welcome-mark" aria-hidden="true"><span class="mark"></span></span>
+        <h1>What are you working on?</h1>
+        <p>Start with a question about your offer, funnel, or sales process.</p>
+        <div class="suggestions" aria-label="Suggested prompts">
+          <button type="button">Review my funnel</button>
+          <button type="button">Clarify my offer</button>
+          <button type="button">Outline a VSL</button>
+          <button type="button">Plan sales follow-up</button>
+        </div>
+      </section>
+      <div id="messages" class="conversation" role="log" aria-label="Conversation" aria-live="polite"></div>
+    </div>
+
+    <div class="composer-area">
+      <form id="composer" class="composer">
+        <textarea id="prompt" name="prompt" rows="1" maxlength="4000" aria-label="Message Derrick Abaitey AI" placeholder="Message Derrick Abaitey AI…" required></textarea>
+        <button id="send" type="submit" disabled>Send</button>
+      </form>
+      <p class="chat-note">Demo replies are scripted. Chats are saved in this browser when storage is available.</p>
+    </div>
+  </main>
+</body>
+</html>
